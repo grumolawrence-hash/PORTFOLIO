@@ -31,8 +31,8 @@ export const PERSONAL_INFO = {
   email: 'grumolawrence@gmail.com',
   githubHandle: 'github.com/grumolawrence-hash',
   githubUrl: 'https://github.com/grumolawrence-hash',
-  portraitSrc: '/assets/aistudio/Young_Man_Navy_Polo_Portrait_Cutout_23b91ec9.png',
-  resumePdfSrc: '/assets/aistudio/JAN_LAWRENCE_GRUMO_adc7983d.pdf',
+  portraitSrc: '/assets/janjan/Young_Man_Navy_Polo_Portrait_Cutout_23b91ec9.png',
+  resumePdfSrc: '/assets/janjan/JAN_LAWRENCE_GRUMO_adc7983d.pdf',
   resumeDownloadName: 'JAN LAWRENCE GRUMO.pdf',
   shortIntro:
     "I'm a BSIT student who enjoys exploring technology and learning new things. I like working on projects, trying different tools, and improving my coding skills. I'm still learning and growing, but I'm always willing to take on new challenges and gain experience. I hope to use what I learn to create useful things that can make everyday tasks easier.",
@@ -86,7 +86,7 @@ export const TECHNICAL_SKILLS: SkillItem[] = [
     category: 'programming',
     categoryLabel: 'Programming Language',
     context: 'Object-oriented desktop systems, Java Swing interfaces, and JDBC connectivity.',
-    logoSrc: '/assets/aistudio/OIP_6f803626.jpg',
+    logoSrc: '/assets/janjan/OIP_6f803626.jpg',
     logoAlt: 'Java programming language logo',
   },
   {
@@ -95,7 +95,7 @@ export const TECHNICAL_SKILLS: SkillItem[] = [
     category: 'programming',
     categoryLabel: 'Programming Language',
     context: 'Problem-solving scripts, foundational programming exercises, and logic building.',
-    logoSrc: '/assets/aistudio/OIP__1__226ddc4f.jpg',
+    logoSrc: '/assets/janjan/OIP__1__226ddc4f.jpg',
     logoAlt: 'Python programming language logo',
   },
   {
@@ -104,7 +104,7 @@ export const TECHNICAL_SKILLS: SkillItem[] = [
     category: 'frontend',
     categoryLabel: 'Frontend Development',
     context: 'Semantic document structure, accessible forms, and clean web page layouts.',
-    logoSrc: '/assets/aistudio/945d8320b2991e7345ea0dda5ee1b6bb_0b239966.jpg',
+    logoSrc: '/assets/janjan/945d8320b2991e7345ea0dda5ee1b6bb_0b239966.jpg',
     logoAlt: 'HTML5 logo',
   },
   {
@@ -113,7 +113,7 @@ export const TECHNICAL_SKILLS: SkillItem[] = [
     category: 'frontend',
     categoryLabel: 'Frontend Development',
     context: 'Responsive layouts, typography alignment, spacing systems, and visual styling.',
-    logoSrc: '/assets/aistudio/OIP__2__91b9213f.jpg',
+    logoSrc: '/assets/janjan/OIP__2__91b9213f.jpg',
     logoAlt: 'CSS logo',
   },
   {
@@ -122,7 +122,7 @@ export const TECHNICAL_SKILLS: SkillItem[] = [
     category: 'frontend',
     categoryLabel: 'Frontend Development',
     context: 'Interactive DOM updates, client-side validation, and responsive interface logic.',
-    logoSrc: '/assets/aistudio/OIP__3__c9a76859.jpg',
+    logoSrc: '/assets/janjan/OIP__3__c9a76859.jpg',
     logoAlt: 'JavaScript logo',
   },
   {
@@ -131,7 +131,7 @@ export const TECHNICAL_SKILLS: SkillItem[] = [
     category: 'database-tools',
     categoryLabel: 'Database',
     context: 'Relational schema design, SQL queries, and Java JDBC application persistence.',
-    logoSrc: '/assets/aistudio/image_4dd28da4.png',
+    logoSrc: '/assets/janjan/image_4dd28da4.png',
     logoAlt: 'MySQL logo',
   },
   {
@@ -140,7 +140,7 @@ export const TECHNICAL_SKILLS: SkillItem[] = [
     category: 'database-tools',
     categoryLabel: 'Development Tool',
     context: 'Primary code editor for writing, debugging, and organizing Java and web projects.',
-    logoSrc: '/assets/aistudio/image_7b26e1c0.png',
+    logoSrc: '/assets/janjan/image_7b26e1c0.png',
     logoAlt: 'Visual Studio Code logo',
     logoDarkBg: true,
   },
@@ -150,7 +150,7 @@ export const TECHNICAL_SKILLS: SkillItem[] = [
     category: 'database-tools',
     categoryLabel: 'Version Control',
     context: 'Source code hosting, repository management, and project collaboration.',
-    logoSrc: '/assets/aistudio/image_6f24bd0c.png',
+    logoSrc: '/assets/janjan/image_6f24bd0c.png',
     logoAlt: 'GitHub logo',
   },
   {
@@ -159,7 +159,7 @@ export const TECHNICAL_SKILLS: SkillItem[] = [
     category: 'database-tools',
     categoryLabel: 'UI/UX Design',
     context: 'Wireframing user flows, interface mockups, and layout planning before coding.',
-    logoSrc: '/assets/aistudio/image_1d1745eb.png',
+    logoSrc: '/assets/janjan/image_1d1745eb.png',
     logoAlt: 'Figma logo',
   },
 ];
@@ -293,10 +293,10 @@ export const EDUCATION_DATA = {
   degree: 'Bachelor of Science in Information Technology (BSIT)',
   academicYear: '2026–2027',
   location: 'Cagayan de Oro City, Misamis Oriental, Philippines',
-  logoSrc: '/assets/aistudio/OIP__4__cd54d5ce.jpg',
+  logoSrc: '/assets/janjan/OIP__4__cd54d5ce.jpg',
   logoAlt: 'University of Science and Technology of Southern Philippines official logo',
   relevantProject: 'ScholarTrackJava — A Java desktop application for managing scholarship applications.',
-  projectThumbnailSrc: '/assets/aistudio/USTP_thumbnail_7948a696.png',
+  projectThumbnailSrc: '/assets/janjan/USTP_thumbnail_7948a696.png',
   projectThumbnailAlt: 'USTP emblem thumbnail for ScholarTrackJava academic project',
 };
 

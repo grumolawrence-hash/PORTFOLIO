@@ -267,7 +267,7 @@ function ScholarTrackWindow({
           desc: 'Awarded to students with outstanding academic performance across all university colleges.',
           deadline: '2026-11-30',
           status: 'Open',
-          logoSrc: '/assets/aistudio/image_17bc10bd.png',
+          logoSrc: '/assets/janjan/image_17bc10bd.png',
           logoAlt: 'USTP Academic Merit Scholarship emblem',
         },
         {
@@ -275,7 +275,7 @@ function ScholarTrackWindow({
           desc: 'Financial assistance grant for deserving collegiate students requiring financial support.',
           deadline: '2026-10-15',
           status: 'Open',
-          logoSrc: '/assets/aistudio/image_c1cff468.png',
+          logoSrc: '/assets/janjan/image_c1cff468.png',
           logoAlt: 'Commission on Higher Education seal',
         },
         {
@@ -283,7 +283,7 @@ function ScholarTrackWindow({
           desc: 'Nationwide scholarship for students pursuing Priority Science and Technology degrees.',
           deadline: '2026-12-01',
           status: 'Open',
-          logoSrc: '/assets/aistudio/image_b2b21a30.png',
+          logoSrc: '/assets/janjan/image_b2b21a30.png',
           logoAlt: 'Department of Science and Technology logo',
         },
         {
@@ -291,7 +291,7 @@ function ScholarTrackWindow({
           desc: 'A one-time special grant provided by the USTP Alumni Association for graduating scholars.',
           deadline: '2026-09-30',
           status: 'Closed',
-          logoSrc: '/assets/aistudio/image_6e007617.png',
+          logoSrc: '/assets/janjan/image_6e007617.png',
           logoAlt: 'USTP Alumni Federation logo',
         },
       ];
@@ -538,28 +538,28 @@ function ScholarTrackWindow({
           'Full Tuition + 5,000 PHP',
           '2026-11-30',
           'Open',
-          '/assets/aistudio/image_17bc10bd.png',
+          '/assets/janjan/image_17bc10bd.png',
         ],
         [
           'CHED Tulong Dunong Program',
           '7,500 PHP per semester',
           '2026-10-15',
           'Open',
-          '/assets/aistudio/image_c1cff468.png',
+          '/assets/janjan/image_c1cff468.png',
         ],
         [
           'DOST-SEI Undergraduate',
           'Tuition + 7,000 PHP/mo',
           '2026-12-01',
           'Open',
-          '/assets/aistudio/image_b2b21a30.png',
+          '/assets/janjan/image_b2b21a30.png',
         ],
         [
           'Alumni Association Grant',
           '10,000 PHP one-time',
           '2026-09-30',
           'Closed',
-          '/assets/aistudio/image_6e007617.png',
+          '/assets/janjan/image_6e007617.png',
         ],
       ];
 
